@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vismaya K - Software Developer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-dark-base text-white">
+
+    <!-- Ambient Glowing Background Blobs -->
+    <div class="blob blob-purple"></div>
+    <div class="blob blob-cyan"></div>
+    <!-- Particles Container -->
+    <div id="particles-container"></div>
+
+    <!-- Sticky Glass Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-nav" id="mainNavbar">
+        <div class="container py-2">
+            <a class="navbar-brand text-white fw-bold d-flex align-items-center gap-2" href="#home">
+                <span class="gradient-text fs-4 font-space">VK.</span>
+            </a>
+            <button class="navbar-toggler border-0 shadow-none text-white p-0" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks">
+                <span class="fs-2">☰</span>
+            </button>
+            <div class="collapse navbar-collapse" id="navLinks">
+                <ul class="navbar-nav ms-auto fw-medium">
+                    <li class="nav-item"><a class="nav-link slide-hover" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link slide-hover" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link slide-hover" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link slide-hover" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link slide-hover" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link slide-hover" href="#certificates">Certificates</a></li>
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0"><a class="btn btn-glow px-4 py-2 text-white fw-bold rounded-pill" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-vh-100 d-flex align-items-center position-relative pt-5 section-top">
+        <div class="container position-relative z-index-2">
+            <div class="row align-items-center flex-column-reverse flex-lg-row">
+                <!-- Text Data -->
+                <div class="col-lg-10 mx-auto text-center mt-5 mt-lg-0 reveal-up">
+                    <div class="badge-glass d-inline-block px-3 py-2 mb-4 text-cyan fw-bold rounded-pill fs-sm letter-wide uppercase">
+                        Available for Opportunities
+                    </div>
+                    <h1 class="display-3 fw-bold mb-3 font-space">
+                        Hi, I'm <br><span class="gradient-text display-3 fw-bold">Vismaya Koorma</span>
+                    </h1>
+                    <h3 class="fs-4 text-muted fw-light mb-4 d-flex justify-content-center gap-2">
+                        <span>I am a</span> <span class="typing-text fw-bold text-white" id="typewriter"></span><span class="cursor text-cyan">|</span>
+                    </h3>
+                    <p class="text-muted fs-6 lh-lg mb-5 mx-auto" style="max-width: 600px;">
+                        Passionate software developer focused on crafting clean, beautiful, and highly scalable digital experiences. Let's engineer the future.
+                    </p>
+                    <div class="d-flex gap-3 justify-content-center mb-5">
+                        <a href="#projects" class="btn btn-glow px-4 py-3 rounded-pill fw-bold letter-wide">View Projects</a>
+                        <a href="#contact" class="btn btn-glass px-4 py-3 rounded-pill fw-bold letter-wide">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-s section-relative z-index-2">
+        <div class="container reveal-up">
+            <h2 class="section-title text-center mb-5 font-space"><span class="gradient-text">About</span> Me</h2>
+            <div class="row align-items-center bg-card glass-card p-4 p-md-5 rounded-4">
+                <div class="col-lg-5 mb-4 mb-lg-0 overflow-hidden rounded-3 position-relative">
+                    <img src="images/hero.jpg" alt="Vismaya Working" class="img-fluid w-100 h-100 object-fit-cover zoom-hover" onerror="this.src='https://placehold.co/600x600/111827/06B6D4?text=VK'">
+                </div>
+                <div class="col-lg-7 ps-lg-5">
+                    <h3 class="fw-bold mb-4">Transforming ideas into <span class="text-purple">technological</span> realities.</h3>
+                    <p class="text-muted lh-lg mb-4">
+                        I am an MCA student currently pursuing my masters at Amal Jyothi College of Engineering. I possess a deep passion for web technologies, python ecosystems, and solving complex architectural dilemmas. My primary focus revolves around full-stack integrations and crafting sophisticated backend logic connected to stunning front-end user experiences.
+                    </p>
+                    <div class="d-flex flex-wrap gap-4 mt-5">
+                        <div>
+                            <h2 class="fw-bold text-white mb-0">5+</h2>
+                            <span class="text-muted fs-sm uppercase letter-wide">Certifications</span>
+                        </div>
+                        <div>
+                            <h2 class="fw-bold text-white mb-0">4+</h2>
+                            <span class="text-muted fs-sm uppercase letter-wide">Projects Built</span>
+                        </div>
+                        <div>
+                            <h2 class="fw-bold text-white mb-0">100%</h2>
+                            <span class="text-muted fs-sm uppercase letter-wide">Dedication</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-s section-relative z-index-2 overflow-hidden">
+        <div class="container reveal-up">
+            <div class="text-center mb-5">
+                <h2 class="section-title font-space mb-3"><span class="gradient-text">Technical</span> Arsenal</h2>
+                <p class="text-muted max-w-lg mx-auto">Tools and technologies I employ to build high-performance systems.</p>
+            </div>
+            
+            <div class="position-relative mx-auto mt-5" style="width: 350px; height: 350px;">
+                <div class="orbit-container w-100 h-100 position-absolute">
+                    <!-- Javascript generates orbit logic -->
+                    <script>
+                        const skills = [
+                            { name: "HTML5", icon: "fab fa-html5", color: "#E34F26" },
+                            { name: "CSS3", icon: "fab fa-css3-alt", color: "#1572B6" },
+                            { name: "JavaScript", icon: "fab fa-js", color: "#F7DF1E" },
+                            { name: "React", icon: "fab fa-react", color: "#61DAFB" },
+                            { name: "Node.js", icon: "fab fa-node-js", color: "#339933" },
+                            { name: "Python", icon: "fab fa-python", color: "#3776AB" },
+                            { name: "MySQL", icon: "fas fa-database", color: "#4479A1" },
+                            { name: "Java", icon: "fab fa-java", color: "#f89820" },
+                            { name: "Android Studio", icon: "fab fa-android", color: "#3DDC84" },
+                            { name: "GitHub", icon: "fab fa-github", color: "#ffffff" }
+                        ];
+                        skills.forEach((s, i) => {
+                            let angle = (i / skills.length) * 360;
+                            document.write(`
+                                <div class="position-absolute top-50 start-50" style="transform: rotate(${angle}deg) translateX(160px);">
+                                    <div class="orbit-counter-spinner">
+                                        <div style="transform: rotate(-${angle}deg); margin-top:-35px; margin-left:-35px; width:70px;" class="text-center">
+                                            <div class="glass-card rounded-circle d-flex align-items-center justify-content-center mx-auto mb-2" style="width: 55px; height: 55px; box-shadow: 0 0 15px ${s.color}40; border: 1px solid ${s.color}80;">
+                                                <i class="${s.icon} fs-3" style="color: ${s.color};"></i>
+                                            </div>
+                                            <span class="d-block fs-xs fw-bold text-white letter-wide" style="white-space: nowrap;">${s.name}</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            `);
+                        });
+                    </script>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-s section-relative z-index-2">
+        <div class="container">
+            <h2 class="section-title text-center font-space mb-5">Featured <span class="gradient-text">Projects</span></h2>
+            
+            <div class="row g-5 justify-content-center">
+                <!-- Project 1: Study Planner -->
+                <div class="col-lg-4 reveal-up">
+                    <div class="project-card bg-card rounded-4 overflow-hidden glass-card h-100 d-flex flex-column">
+                        <div class="project-img position-relative overflow-hidden" style="height:250px;">
+                            <img src="images/project-1.png" class="w-100 h-100 object-fit-cover zoom-hover" alt="Study Planner">
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <h4 class="text-white fw-bold mb-3">Study Planner System</h4>
+                            <p class="text-muted fs-sm flex-grow-1">A highly scalable web application designed to help students optimize their study schedules and track assignments effectively through automated insights.</p>
+                            <div class="d-flex flex-wrap gap-2 mb-4">
+                                <span class="badge badge-glass text-cyan fw-normal py-1 px-2 fs-xs">Django</span>
+                                <span class="badge badge-glass text-purple fw-normal py-1 px-2 fs-xs">Python</span>
+                                <span class="badge badge-glass text-muted fw-normal py-1 px-2 fs-xs">HTML/CSS</span>
+                            </div>
+                            <div class="d-flex flex-column gap-2 mt-auto">
+                                <a href="http://18.61.156.32" target="_blank" class="btn btn-glow btn-sm w-100 py-2 rounded-3 text-white fw-bold">Live Demo</a>
+                                <a href="https://github.com/Vismaya-Koorma/Planora_Study" target="_blank" class="btn btn-glass btn-sm w-100 py-2 rounded-3 text-white fw-bold">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Blind Stick -->
+                 <div class="col-lg-4 reveal-up delay-1">
+                    <div class="project-card bg-card rounded-4 overflow-hidden glass-card h-100 d-flex flex-column">
+                        <div class="project-img position-relative overflow-hidden" style="height:250px;">
+                            <img src="images/project-2.jpg" class="w-100 h-100 object-fit-cover zoom-hover" alt="Blind Stick">
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <h4 class="text-white fw-bold mb-3">Intelligent Blind Stick</h4>
+                            <p class="text-muted fs-sm flex-grow-1">An IoT-driven hardware project incorporating advanced sensors to detect water puddles and obstacles, delivering instant haptic feedback to users.</p>
+                            <div class="d-flex flex-wrap gap-2 mb-4">
+                                <span class="badge badge-glass text-cyan fw-normal py-1 px-2 fs-xs">IoT</span>
+                                <span class="badge badge-glass text-purple fw-normal py-1 px-2 fs-xs">Sensors</span>
+                                <span class="badge badge-glass text-muted fw-normal py-1 px-2 fs-xs">C</span>
+                            </div>
+                            <div class="d-flex flex-column gap-2 mt-auto">
+                                <button type="button" data-bs-toggle="modal" data-bs-target="#blindStickModal" class="btn btn-glow btn-sm w-100 py-2 rounded-3 text-white fw-bold">About</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: JAMstack Blog -->
+                <div class="col-lg-4 reveal-up delay-2">
+                    <div class="project-card bg-card rounded-4 overflow-hidden glass-card h-100 d-flex flex-column">
+                        <div class="project-img position-relative overflow-hidden" style="height:250px;">
+                            <img src="images/project-3.png" class="w-100 h-100 object-fit-cover zoom-hover" alt="JAMstack Blog">
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <h4 class="text-white fw-bold mb-3">JAMstack Architecture Blog</h4>
+                            <p class="text-muted fs-sm flex-grow-1">A comprehensive article examining the modern architectural paradigms, exploring decentralized web engineering, and performance optimizations using JAMstack patterns.</p>
+                            <div class="d-flex flex-wrap gap-2 mb-4">
+                                <span class="badge badge-glass text-cyan fw-normal py-1 px-2 fs-xs">Blogging</span>
+                                <span class="badge badge-glass text-purple fw-normal py-1 px-2 fs-xs">Architecture</span>
+                                <span class="badge badge-glass text-muted fw-normal py-1 px-2 fs-xs">Web Dev</span>
+                            </div>
+                            <div class="d-flex flex-column gap-2 mt-auto">
+                                <a href="https://vismaya-koorma.github.io/JAMstack-Architecture/" target="_blank" class="btn btn-glow btn-sm w-100 py-2 rounded-3 text-white fw-bold">Read Post</a>
+                                <a href="https://github.com/Vismaya-Koorma" class="btn btn-glass btn-sm w-100 py-2 rounded-3 text-white fw-bold">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Timeline -->
+    <section id="education" class="py-s section-relative z-index-2">
+        <div class="container reveal-up">
+            <h2 class="section-title text-center font-space mb-5"><span class="gradient-text">Academic</span> Journey</h2>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="timeline-box position-relative">
+                        <!-- Line -->
+                        <div class="timeline-line position-absolute h-100 bg-glass" style="width: 2px; left: 24px;"></div>
+                        
+                        <!-- Timeline Element 1 -->
+                        <div class="timeline-item position-relative mb-5 ps-5 ms-3 reveal-up">
+                            <div class="timeline-point position-absolute rounded-circle glow-shadow-purple" style="width: 16px; height: 16px; left: -26px; top: 10px; background-color: var(--primary);"></div>
+                            <div class="bg-card glass-card p-4 rounded-4 glow-border-hover">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <h5 class="text-white fw-bold mb-0">Master of Computer Applications</h5>
+                                    <span class="badge badge-glass text-purple">2025 - 2027</span>
+                                </div>
+                                <h6 class="text-cyan mb-3 fs-sm">Amal Jyothi College of Engineering</h6>
+                                <p class="text-muted fs-sm mb-0 lh-lg">Focusing extensively on advanced software logic, cloud infrastructure, AI concepts, and full-stack integration frameworks.</p>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Element 2 -->
+                        <div class="timeline-item position-relative mb-5 ps-5 ms-3 reveal-up">
+                            <div class="timeline-point position-absolute rounded-circle glow-shadow-cyan" style="width: 16px; height: 16px; left: -26px; top: 10px; background-color: var(--secondary);"></div>
+                            <div class="bg-card glass-card p-4 rounded-4 glow-border-hover">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <h5 class="text-white fw-bold mb-0">BSc Computer Science</h5>
+                                    <span class="badge badge-glass text-cyan">2021 - 2024</span>
+                                </div>
+                                <h6 class="text-cyan mb-3 fs-sm">College of Applied Science Kuthuparamba</h6>
+                                <p class="text-muted fs-sm mb-0 lh-lg">Achieved strong fundamentals in procedural and object-oriented programming, basic database mappings, and web mechanics.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Grid -->
+    <section id="certificates" class="py-s section-relative z-index-2">
+        <div class="container reveal-up">
+            <h2 class="section-title text-center font-space mb-5">Professional <span class="gradient-text">Certificates</span></h2>
+            
+            <div class="row g-4">
+                <!-- Cert 1 -->
+                <div class="col-md-6 col-lg-4 reveal-up">
+                    <div class="cert-card p-4 rounded-4 bg-card glass-card hover-glow h-100 d-flex flex-column">
+                        <h6 class="text-white fw-bold lh-base flex-grow-1">Responsive Web Design Certification</h6>
+                        <div class="mt-3 border-top border-secondary border-opacity-25 pt-3">
+                            <p class="text-cyan fs-sm mb-1">SkillSoft</p>
+                            <span class="badge badge-glass text-purple fs-xs">2026</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 2 -->
+                <div class="col-md-6 col-lg-4 reveal-up delay-1">
+                    <div class="cert-card p-4 rounded-4 bg-card glass-card hover-glow h-100 d-flex flex-column">
+                        <h6 class="text-white fw-bold lh-base flex-grow-1">Machine Learning Certification</h6>
+                        <div class="mt-3 border-top border-secondary border-opacity-25 pt-3">
+                            <p class="text-cyan fs-sm mb-1">NPTEL, Indian Institute of Technology Madras</p>
+                            <span class="badge badge-glass text-purple fs-xs">2026</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 3 -->
+                <div class="col-md-6 col-lg-4 reveal-up delay-2">
+                    <div class="cert-card p-4 rounded-4 bg-card glass-card hover-glow h-100 d-flex flex-column">
+                        <h6 class="text-white fw-bold lh-base flex-grow-1">Blockchain and Its Applications Certification</h6>
+                        <div class="mt-3 border-top border-secondary border-opacity-25 pt-3">
+                            <p class="text-cyan fs-sm mb-1">NPTEL, Indian Institute of Technology Kharagpur</p>
+                            <span class="badge badge-glass text-purple fs-xs">2026</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 4 -->
+                <div class="col-lg-6 reveal-up">
+                    <div class="cert-card p-4 rounded-4 bg-card glass-card hover-glow h-100 d-flex flex-column">
+                        <h6 class="text-white fw-bold lh-base flex-grow-1">Smart India Hackathon (SIH) Participation</h6>
+                        <div class="mt-3 border-top border-secondary border-opacity-25 pt-3">
+                            <p class="text-cyan fs-sm mb-1">Ministry of Education, Government of India</p>
+                            <span class="badge badge-glass text-purple fs-xs">2025</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 5 -->
+                <div class="col-lg-6 reveal-up delay-1">
+                    <div class="cert-card p-4 rounded-4 bg-card glass-card hover-glow h-100 d-flex flex-column">
+                        <h6 class="text-white fw-bold lh-base flex-grow-1">Python Data Structures And Algorithms</h6>
+                        <div class="mt-3 border-top border-secondary border-opacity-25 pt-3">
+                            <p class="text-cyan fs-sm mb-1">INFOSYS SPRINGBOARD</p>
+                            <span class="badge badge-glass text-purple fs-xs">2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="py-s section-relative z-index-2 position-relative pt-5 pb-5 mb-5">
+        <div class="container reveal-up">
+            <div class="glass-form-wrapper mx-auto p-4 p-md-5 rounded-4 bg-card glass-card position-relative" style="max-width: 800px; z-index: 10;">
+                <div class="text-center mb-5">
+                    <h2 class="font-space fw-bold text-white mb-3"><span class="gradient-text">Get in</span> Touch</h2>
+                    <p class="text-muted fs-sm">Have a project or opportunity? Send a message directly to my inbox.</p>
+                </div>
+                
+                <!-- Success Message Overlay (hidden by default) -->
+                <div id="successOverlay" class="position-absolute w-100 h-100 top-0 left-0 bg-card rounded-4 d-flex align-items-center justify-content-center flex-column text-center p-5 d-none z-index-3 fade-transition">
+                    <h1 class="display-1 text-cyan mb-4">✓</h1>
+                    <h3 class="text-white fw-bold mb-2">Transmission Successful!</h3>
+                    <p class="text-muted">I've received your message and will secure a reply back to you shortly.</p>
+                    <button class="btn btn-glass mt-4 px-4 py-2" onclick="resetForm()">Send Another</button>
+                </div>
+
+                <form id="saasContactForm" onsubmit="handleFormSubmit(event)" class="position-relative">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <label class="form-label text-white fs-xs uppercase letter-wide">Full Name</label>
+                            <input type="text" class="form-control saas-input py-3 px-4 text-white rounded-3 shadow-none" placeholder="John Doe" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label text-white fs-xs uppercase letter-wide">Email Address</label>
+                            <input type="email" class="form-control saas-input py-3 px-4 text-white rounded-3 shadow-none" placeholder="john@example.com" required>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label text-white fs-xs uppercase letter-wide">Message Payload</label>
+                            <textarea class="form-control saas-input py-3 px-4 text-white rounded-3 shadow-none" rows="4" placeholder="How can we build the future together?" required></textarea>
+                        </div>
+                        <div class="col-12 mt-5 text-center">
+                            <button type="submit" class="btn btn-glow w-100 py-3 rounded-3 fw-bold letter-wide fs-6">INITIALIZE CONTACT</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <!-- Blobs strictly for form decor -->
+            <div class="blob blob-purple" style="top:50%; left:20%; width: 300px; height: 300px;"></div>
+            <div class="blob blob-cyan" style="top:70%; right:20%; width: 300px; height: 300px;"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-base border-top border-secondary border-opacity-25 pt-5 pb-4 position-relative z-index-2 mt-5">
+        <div class="container text-center">
+            <div class="d-flex justify-content-center gap-4 mb-4">
+                <a href="https://github.com/Vismaya-Koorma" class="social-icon rounded-circle d-flex align-items-center justify-content-center hover-glow" title="GitHub">
+                    <span>🗂️</span>
+                </a>
+                <a href="https://www.linkedin.com/in/vismaya-koorma-9b4051296" class="social-icon rounded-circle d-flex align-items-center justify-content-center hover-glow" title="LinkedIn">
+                    <span>💼</span>
+                </a>
+                <a href="mailto:vismayak8132@gmail.com" class="social-icon rounded-circle d-flex align-items-center justify-content-center hover-glow" title="Email">
+                    <span>📧</span>
+                </a>
+            </div>
+            <p class="text-muted fs-xs letter-wide uppercase mb-0">© 2026 VISMAYA KOORMA.</p>
+        </div>
+        
+        <!-- Back to top button -->
+        <a href="#home" class="back-to-top btn btn-glow rounded-circle position-fixed bottom-0 end-0 m-4 d-flex align-items-center justify-content-center text-white text-decoration-none shadow-lg opacity-0" style="width: 45px; height: 45px; transition: opacity 0.3s; z-index: 100;">
+            ↑
+        </a>
+    </footer>
+
+    <!-- Blind Stick Modal -->
+    <div class="modal fade" id="blindStickModal" tabindex="-1" aria-labelledby="blindStickModalLabel" aria-hidden="true" style="z-index: 1055;">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content bg-card border border-primary glass-card shadow-lg rounded-4">
+                <div class="modal-header border-bottom border-secondary border-opacity-25 pb-3">
+                    <h5 class="modal-title font-space text-white fw-bold" id="blindStickModalLabel">Intelligent Blind Stick</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4 text-muted lh-lg fs-sm text-justify">
+                    Introducing the Intelligent Blind Stick, a groundbreaking innovation designed to empower 
+                    individuals with visual impairments by revolutionizing their mobility and safety. This 
+                    intelligent device incorporates cutting-edge features, including obstacle detection through 
+                    an HC-SR04 ultrasonic sensor, moisture sensing technology, and emergency 
+                    communication capabilities. Complemented by a companion Android application offering 
+                    real-time tracking, audio warnings, and secure data transmission to the Google Cloud, this 
+                    system aims to enhance the independence and safety of the blind and visually impaired 
+                    community. The integration of a camera and the YOLO algorithm further elevates this 
+                    technology, enabling real-time object recognition and audio announcements, transforming 
+                    the traditional blind stick into an intelligent and user-friendly device. The Intelligent Blind 
+                    Stick represents a comprehensive solution, merging advanced technology with robust 
+                    components to make a significant impact on the daily lives of visually impaired 
+                    individuals, fostering greater self-reliance and peace of mind.
+                </div>
+                <div class="modal-footer border-0 pt-0">
+                    <button type="button" class="btn btn-glass px-4 py-2" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap & Particles JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
